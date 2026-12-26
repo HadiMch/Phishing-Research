@@ -1,3 +1,5 @@
+[![Documentation checks](https://github.com/HadiMch/Phishing-Research/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/HadiMch/Phishing-Research/actions/workflows/docs.yml)
+
 # Preventing Phishing Attacks — Research Study
 
 An academic research project exploring phishing attacks and practical approaches to recognizing and preventing them.
