@@ -1,0 +1,38 @@
+name: Documentation checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    name: Verify README document links
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check local Markdown links
+        run: |
+          python - <<'PY'
+          import pathlib
+          import re
+          import urllib.parse
+
+          readme = pathlib.Path("README.md")
+          text = readme.read_text(encoding="utf-8")
+          links = re.findall(r'\[[^\]]+\]\(([^)]+)\)', text)
+          missing = []
+          for link in links:
+              target = link.split("#", 1)[0]
+              if not target or re.match(r"^[a-z][a-z0-9+.-]*://", target, re.I) or target.startswith("mailto:"):
+                  continue
+              path = pathlib.Path(urllib.parse.unquote(target))
+              if not path.exists():
+                  missing.append(target)
+          if missing:
+              raise SystemExit("Missing README targets: " + ", ".join(missing))
+          print(f"PASS: verified {len(links)} README links.")
+          PY
