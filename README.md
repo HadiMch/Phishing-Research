@@ -1,15 +1,28 @@
-# 🛡️ Phishing Research Study
+# Preventing Phishing Attacks — Research Study
 
-This repository contains a personal research report on phishing attacks, their techniques, case studies, and methods of prevention.
+An academic research project exploring phishing attacks and practical approaches to recognizing and preventing them.
 
-## 📄 Contents
+## Research Topics
 
-- Types of phishing (email, smishing, vishing)
-- Case studies and real-world examples
-- Detection and prevention techniques
-- Statistics and trends
+- Common phishing channels, including email, SMS and voice-based scams
+- Social engineering techniques and attack patterns
+- Examples and case studies
+- Warning signs and detection approaches
+- Prevention practices for individuals and organizations
 
-## 📚 Author
+## Research Deliverables
 
-Hadi Mcheimech – Independent Researcher | 2025
+- **[Download the research paper (PDF)](Preventing%20Phishing%20Attacks.pdf)**
+- Editable document: `Preventing Phishing Attacks.docx`
 
+## Purpose
+
+The study aims to explain how phishing attempts manipulate users and to summarize defensive habits that reduce the risk of credential theft and related fraud.
+
+## Project Type
+
+Academic research project.
+
+## Author
+
+**Hadi Mcheimech** — [GitHub](https://github.com/HadiMch) · [LinkedIn](https://www.linkedin.com/in/hadi-mcheimech-a23791309)
