@@ -17,6 +17,10 @@ An academic research project exploring phishing attacks and practical approaches
 - **[Download the research paper (PDF)](Preventing%20Phishing%20Attacks.pdf)**
 - Editable document: `Preventing Phishing Attacks.docx`
 
+## Verification
+
+GitHub Actions checks that local Markdown links in this README resolve to files in the repository. The latest recorded documentation-check run passed. This validates document links, not the academic accuracy of the research content.
+
 ## Purpose
 
 The study aims to explain how phishing attempts manipulate users and to summarize defensive habits that reduce the risk of credential theft and related fraud.
