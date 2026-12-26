@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+~$*.doc
+~$*.docx
+~$*.ppt
+~$*.pptx
+*.tmp
+*.bak
+.idea/
+.vscode/
